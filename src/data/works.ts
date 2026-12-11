@@ -38,6 +38,12 @@ export const WEB_WORKS: Work[] = [
     image: '/assets/works/loon.webp',
     sector: { tr: 'Dijital Ajans', en: 'Digital Agency' },
   },
+  {
+    name: 'Green Pi Enerji',
+    url: 'https://www.greenpi.com.tr/',
+    image: '/assets/works/greenpi.webp',
+    sector: { tr: 'Enerji Çözümleri', en: 'Energy Solutions' },
+  },
 ]
 
 export const CRM_WORKS: Work[] = [

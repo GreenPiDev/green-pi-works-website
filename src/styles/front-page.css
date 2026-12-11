@@ -1131,18 +1131,19 @@
       font-size: 13.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em;
       color: #15803d; margin-bottom: 20px;
     }
-    /* Tüm çalışmalar tek satırda; sığmayan dar ekranlarda yatay kaydırma */
+    /* Her satırda 3 çalışma; tabletlerde 2, telefonda 1 */
     .works-grid {
-      display: flex; gap: 16px;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      padding: 4px 4px 12px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 4px;
     }
+    .works-grid.is-single { grid-template-columns: minmax(0, 320px); justify-content: center; }
+    @media (max-width: 760px) { .works-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; } }
+    @media (max-width: 480px) { .works-grid { grid-template-columns: minmax(0, 1fr); } }
     .work-card {
-      flex: 1 1 0;
-      min-width: 190px;
-      max-width: 260px;
-      scroll-snap-align: start;
       display: flex; flex-direction: column;
       background: #ffffff;
       border: 1px solid rgba(21, 128, 61, 0.18);
@@ -1152,7 +1153,6 @@
       box-shadow: 0 4px 16px rgba(15, 60, 38, 0.06);
       transition: transform .25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .25s, border-color .25s;
     }
-    .works-grid.is-single .work-card { max-width: 320px; }
     .work-card:hover {
       transform: translateY(-4px);
       border-color: rgba(21, 128, 61, 0.45);
@@ -1193,9 +1193,6 @@
       transition: background .2s, color .2s;
     }
     .work-card:hover .work-visit { background: #15803d; color: #ffffff; }
-    /* Ortalama: taşmada sol kartın kesilmemesi için justify-content yerine auto margin */
-    .work-card:first-child { margin-left: auto; }
-    .work-card:last-child { margin-right: auto; }
 
     /* =====================================================================
        DEMO SHOWCASE WINDOW MODAL
