@@ -1,6 +1,7 @@
 import { PROJECT_MODAL_DATA } from '../data/modalData'
 import type { Lang } from '../utils/i18n'
 import { css } from '../utils/css'
+import { PROJECT_WORKS, displayDomain } from '../data/works'
 
 interface Props {
   lang: Lang
@@ -29,6 +30,7 @@ export default function ProjectModals(p: Props) {
     (data.category && data.category.indexOf('CRM') !== -1) ||
     (data.title && data.title.indexOf('CRM') !== -1)
   const isWeb = projectIndex === 0
+  const works = PROJECT_WORKS[projectIndex] ?? []
 
   const urlText = isCrm
     ? 'https://greenpiworks.com/crm/'
@@ -40,6 +42,8 @@ export default function ProjectModals(p: Props) {
   const scopeLabel = isEn ? 'Scope & Features' : 'Kapsam & Özellikler'
   const ctaText = isEn ? 'Get a Quote →' : 'Teklif Al →'
   const processLabel = isEn ? 'SERVICE PROCESS' : 'HİZMET SÜRECİ'
+  const worksLabel = isEn ? 'OUR WORK' : 'ÇALIŞMALARIMIZ'
+  const visitText = isEn ? 'Visit Website' : 'Siteyi Ziyaret Et'
   // const demoBtnText = isEn ? 'Explore Live Demo →' : 'Canlı Demoyu İncele →'
   const fallbackMsg = isEn
     ? 'A dedicated live interactive demo environment is being configured for this service. Please contact us for custom demonstrations.'
@@ -123,6 +127,39 @@ export default function ProjectModals(p: Props) {
               </div>
 
               <div style={css('width:100%; max-width:1040px; height:1px; background:rgba(21,128,61,0.14); margin:12px auto;')} />
+
+              {/* Works gallery — çalışması tanımlı projelerde */}
+              {works.length > 0 && (
+                <>
+                  <div className="works-section">
+                    <div className="works-label">{worksLabel}</div>
+                    <div className={'works-grid' + (works.length === 1 ? ' is-single' : '')}>
+                      {works.map((w) => (
+                        <a key={w.url} className="work-card" href={w.url} target="_blank" rel="noopener noreferrer">
+                          <div className="work-browser">
+                            <div className="work-browser-bar">
+                              <span /><span /><span />
+                              <div className="work-browser-url">{displayDomain(w.url)}</div>
+                            </div>
+                            <div className="work-shot">
+                              <img src={w.image} alt={w.name} loading="lazy" width={960} height={600} />
+                            </div>
+                          </div>
+                          <div className="work-info">
+                            <div>
+                              <div className="work-name">{w.name}</div>
+                              <div className="work-sector">{w.sector[lang] ?? w.sector.tr}</div>
+                            </div>
+                            <span className="work-visit">{visitText} ↗</span>
+                          </div>
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+
+                  <div style={css('width:100%; max-width:1040px; height:1px; background:rgba(21,128,61,0.14); margin:12px auto;')} />
+                </>
+              )}
 
               {/* Features — 2 columns */}
               <div

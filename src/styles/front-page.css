@@ -1091,7 +1091,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      justify-content: center;
+      justify-content: flex-start; /* taşmada üst kısım kesilmesin; ortalamayı wrapper'ın margin:auto'su yapar */
       text-align: center;
       background: #ffffff;
     }
@@ -1125,6 +1125,75 @@
       transform: translateY(-2px);
       box-shadow: 0 12px 36px rgba(21, 128, 61, 0.45);
       background: #14532d;
+    }
+
+    /* ---- Works gallery (Kurumsal Web Sitesi modalı) ---- */
+    .works-section { width: 100%; max-width: 1100px; margin: 0 auto; }
+    .works-label {
+      font-size: 13.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.14em;
+      color: #15803d; margin-bottom: 20px;
+    }
+    .works-grid {
+      display: flex; flex-wrap: wrap; justify-content: center; gap: 22px;
+    }
+    .work-card {
+      flex: 0 1 calc((100% - 44px) / 3);
+      min-width: 260px;
+      display: flex; flex-direction: column;
+      background: #ffffff;
+      border: 1px solid rgba(21, 128, 61, 0.18);
+      border-radius: 14px;
+      overflow: hidden;
+      text-decoration: none; color: inherit; text-align: left;
+      box-shadow: 0 4px 16px rgba(15, 60, 38, 0.06);
+      transition: transform .25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow .25s, border-color .25s;
+    }
+    .works-grid.is-single .work-card { flex-basis: min(560px, 100%); }
+    .work-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(21, 128, 61, 0.45);
+      box-shadow: 0 14px 34px rgba(15, 60, 38, 0.14);
+    }
+    .work-browser-bar {
+      display: flex; align-items: center; gap: 6px;
+      padding: 8px 12px;
+      background: #f0f7f3;
+      border-bottom: 1px solid rgba(15, 60, 38, 0.08);
+    }
+    .work-browser-bar > span {
+      width: 8px; height: 8px; border-radius: 50%; background: #cfe0d5; flex-shrink: 0;
+    }
+    .work-browser-url {
+      flex: 1; margin-left: 8px;
+      font-size: 11px; font-weight: 600; color: #557860;
+      background: #ffffff; border-radius: 6px; padding: 3px 10px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .work-shot { aspect-ratio: 16 / 10; overflow: hidden; background: #0e1a14; }
+    .work-shot img {
+      width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block;
+      transition: transform .6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .work-card:hover .work-shot img { transform: scale(1.04); }
+    .work-info {
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      padding: 14px 16px;
+    }
+    .work-name { font-family: 'Space Grotesk', sans-serif; font-size: 17px; font-weight: 700; color: #0e2016; }
+    .work-sector { font-size: 12.5px; font-weight: 600; color: #557860; margin-top: 2px; }
+    .work-visit {
+      flex-shrink: 0;
+      font-size: 12.5px; font-weight: 700; color: #15803d;
+      background: #f0faf4; border: 1px solid rgba(21, 128, 61, 0.25);
+      border-radius: 20px; padding: 6px 12px;
+      transition: background .2s, color .2s;
+    }
+    .work-card:hover .work-visit { background: #15803d; color: #ffffff; }
+    @media (max-width: 900px) {
+      .work-card { flex-basis: calc((100% - 22px) / 2); }
+    }
+    @media (max-width: 600px) {
+      .work-card { flex-basis: 100%; min-width: 0; }
     }
 
     /* =====================================================================
