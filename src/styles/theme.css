@@ -1,18 +1,4 @@
-/*
-Theme Name: Green Pi Works Panel
-Theme URI: https://greenpiworks.com/
-Author: Green Pi
-Author URI: https://greenpiworks.com/
-Description: Green Pi Works için admin panelden düzenlenebilir, animasyonlu, modern, tek sayfalık WordPress kurumsal tema. Web tasarım, CRM çözümleri, yazılım geliştirme, B2B dijital hizmetler, teknik altyapı, grafik tasarım, katalog tasarımı, sosyal medya yönetimi, bakım ve destek hizmetleri için hazırlanmıştır.
-Version: 1.2.0
-Requires at least: 5.8
-Tested up to: 6.5
-Requires PHP: 7.4
-License: GPL-2.0-or-later
-License URI: https://www.gnu.org/licenses/gpl-2.0.html
-Text Domain: greenpiworks
-Tags: custom-background, custom-logo, one-page, business, portfolio, responsive-layout
-*/
+/* Green Pi Works — tema değişkenleri ve temel stiller */
 
 :root {
   --bg: #f6faf7;

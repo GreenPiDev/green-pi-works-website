@@ -6,7 +6,7 @@ export const PROJECT_MODAL_DATA: Record<"tr" | "en", ModalData[]> = {
           title: "Kurumsal Web Sitesi",
           category: "Web Tasarım",
           tech: "PHP / HTML5 / CSS / JS",
-          desc: "Markanızı dijitalde en iyi temsil edecek kurumsal web sitesi hizmetimiz; özel tasarım, hızlı yüklenme ve mobil uyumluluk üzerine inşa edilir. WordPress ya da tamamen özel altyapı seçenekleriyle sunulur.",
+          desc: "Markanızı dijitalde en iyi temsil edecek kurumsal web sitesi hizmetimiz; özel tasarım, hızlı yüklenme ve mobil uyumluluk üzerine inşa edilir.",
           features: ["Kurumsal kimliğe özel UI/UX tasarım", "Mobil uyumlu arayüz tasarımı", "SEO altyapısı ve sayfa hızı optimizasyonu", "İletişim formları ve CTA entegrasyonu"],
           steps: ["İhtiyaç Analizi", "Arayüz & Prototip", "Tasarım & Kodlama", "Test & Yayın"],
           brandAbout: "Green Pi Works, işletmenizin dijital yüzünü tasarlar. Kurumsal kimliğinizi, hedef kitlenizi ve rekabet ortamınızı analiz ederek tamamen size özel bir web sitesi üretiriz.",
@@ -35,7 +35,7 @@ export const PROJECT_MODAL_DATA: Record<"tr" | "en", ModalData[]> = {
         {
           title: "B2B Bayi & Sipariş Altyapısı",
           category: "B2B Dijital Hizmetler",
-          tech: "PHP / WooCommerce / REST",
+          tech: "PHP / REST API / MySQL",
           desc: "Bayi ağınızı dijitale taşıyın. Sipariş yönetimi, özel fiyatlandırma, bayi portalı ve stok takibiyle bütün satış kanallarınızı tek çatı altında birleştirin.",
           features: ["Bayi giriş portalı ve özel fiyatlar", "Toplu sipariş ve onay akışı", "Stok & depo entegrasyonu", "Fatura & ön muhasebe modülü", "Mobil uyumlu sipariş arayüzü", "ERP / muhasebe API bağlantısı"],
           steps: ["İş Akışı Analizi", "Portal Tasarımı", "Entegrasyon", "Eğitim & Canlı"],
@@ -92,10 +92,10 @@ export const PROJECT_MODAL_DATA: Record<"tr" | "en", ModalData[]> = {
           category: "Bakım ve Destek",
           tech: "7/24 Monitoring / cPanel / Git",
           desc: "Siteniz yayına alındıktan sonra da yanınızdayız. Düzenli güncelleme, yedekleme, güvenlik taraması ve öncelikli teknik destek ile sisteminiz her zaman sağlıklı çalışır.",
-          features: ["WordPress & eklenti güncellemeleri", "Haftalık otomatik yedekleme", "Güvenlik & kötü yazılım taraması", "7/24 uptime izleme", "1 iş günü içinde destek yanıtı", "Aylık performans raporu"],
+          features: ["Sistem & güvenlik güncellemeleri", "Haftalık otomatik yedekleme", "Güvenlik & kötü yazılım taraması", "7/24 uptime izleme", "1 iş günü içinde destek yanıtı", "Aylık performans raporu"],
           steps: ["Mevcut Durum Analizi", "Bakım Planı", "Sürekli İzleme", "Öncelikli Destek"],
           brandAbout: "Siteniz yayına alındıktan sonra da yanınızdayız. Güncelleme, yedekleme, güvenlik ve öncelikli teknik destek hizmetleri.",
-          highlights: ["WordPress güncellemeleri", "Haftalık yedekleme", "Güvenlik taraması", "1 iş günü destek"]
+          highlights: ["Düzenli güncellemeler", "Haftalık yedekleme", "Güvenlik taraması", "1 iş günü destek"]
         }
         */
       ],
@@ -104,7 +104,7 @@ export const PROJECT_MODAL_DATA: Record<"tr" | "en", ModalData[]> = {
           title: "Corporate Web Architecture",
           category: "Web Design",
           tech: "PHP / HTML5 / CSS / JS",
-          desc: "Our corporate website engineering creates a commanding digital presence with bespoke design, ultra-fast load times, and flawless mobile responsiveness. Delivered via custom architecture or tailored CMS platforms.",
+          desc: "Our corporate website engineering creates a commanding digital presence with bespoke design, ultra-fast load times, and flawless mobile responsiveness.",
           features: ["Bespoke UI/UX brand experience", "Fully responsive adaptive layouts", "Advanced SEO architecture & Core Web Vitals optimization", "High-converting lead forms & CTA integration"],
           steps: ["Discovery & Requirements", "Wireframing & Prototyping", "UI Design & Engineering", "QA Testing & Launch"],
           brandAbout: "Green Pi Works architects your company's premier digital gateway. We analyze your brand identity, market position, and target audience to engineer a fully customized corporate platform.",
@@ -133,7 +133,7 @@ export const PROJECT_MODAL_DATA: Record<"tr" | "en", ModalData[]> = {
         {
           title: "B2B Order & Dealer Portal",
           category: "B2B Digital Services",
-          tech: "PHP / WooCommerce / REST",
+          tech: "PHP / REST API / MySQL",
           desc: "Digitize and automate your dealer network. Centralize wholesale ordering, tiered custom pricing, catalog quotas, and inventory synchronization under a secure enterprise portal.",
           features: ["Secure dealer login & dynamic contract pricing", "Bulk ordering & multi-level approval workflows", "Real-time warehouse & ERP inventory sync", "Automated e-invoicing & ledger integration", "Mobile-optimized wholesale order interface", "Custom RESTful enterprise API connector"],
           steps: ["Business Process Scoping", "Portal UX & Workflow Design", "Integration & Testing", "Onboarding & Go-Live"],
@@ -190,7 +190,7 @@ export const PROJECT_MODAL_DATA: Record<"tr" | "en", ModalData[]> = {
           category: "Maintenance & Support",
           tech: "24/7 Monitoring / cPanel / Git",
           desc: "Our engineering team remains by your side long after launch. Routine core updates, offsite backups, vulnerability scans, and priority response ensure your systems operate with total stability.",
-          features: ["Core framework & plugin security patches", "Automated weekly cloud backup archives", "Proactive vulnerability & malware sweeps", "24/7 server uptime & performance monitoring", "Priority same-day emergency ticket response", "Monthly health & SLA performance reports"],
+          features: ["Core framework & dependency security patches", "Automated weekly cloud backup archives", "Proactive vulnerability & malware sweeps", "24/7 server uptime & performance monitoring", "Priority same-day emergency ticket response", "Monthly health & SLA performance reports"],
           steps: ["System Health Baseline", "Preventative Maintenance", "24/7 Live Monitoring", "Priority Ticket Support"],
           brandAbout: "Post-launch dedicated maintenance. Routine updates, encrypted backups, vulnerability scanning, and priority technical support.",
           highlights: ["Platform updates", "Automated backups", "Security scanning", "Priority response SLA"]
