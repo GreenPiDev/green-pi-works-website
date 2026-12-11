@@ -128,39 +128,6 @@ export default function ProjectModals(p: Props) {
 
               <div style={css('width:100%; max-width:1040px; height:1px; background:rgba(21,128,61,0.14); margin:12px auto;')} />
 
-              {/* Works gallery — çalışması tanımlı projelerde */}
-              {works.length > 0 && (
-                <>
-                  <div className="works-section">
-                    <div className="works-label">{worksLabel}</div>
-                    <div className={'works-grid' + (works.length === 1 ? ' is-single' : '')}>
-                      {works.map((w) => (
-                        <a key={w.url} className="work-card" href={w.url} target="_blank" rel="noopener noreferrer">
-                          <div className="work-browser">
-                            <div className="work-browser-bar">
-                              <span /><span /><span />
-                              <div className="work-browser-url">{displayDomain(w.url)}</div>
-                            </div>
-                            <div className="work-shot">
-                              <img src={w.image} alt={w.name} loading="lazy" width={960} height={600} />
-                            </div>
-                          </div>
-                          <div className="work-info">
-                            <div>
-                              <div className="work-name">{w.name}</div>
-                              <div className="work-sector">{w.sector[lang] ?? w.sector.tr}</div>
-                            </div>
-                            <span className="work-visit">{visitText} ↗</span>
-                          </div>
-                        </a>
-                      ))}
-                    </div>
-                  </div>
-
-                  <div style={css('width:100%; max-width:1040px; height:1px; background:rgba(21,128,61,0.14); margin:12px auto;')} />
-                </>
-              )}
-
               {/* Features — 2 columns */}
               <div
                 style={css(
@@ -213,6 +180,39 @@ export default function ProjectModals(p: Props) {
                   ))}
                 </div>
               </div>
+
+              {/* Works gallery — çalışması tanımlı projelerde */}
+              {works.length > 0 && (
+                <>
+                  <div style={css('width:100%; max-width:1040px; height:1px; background:rgba(21,128,61,0.14); margin:12px auto;')} />
+
+                  <div className="works-section">
+                    <div className="works-label">{worksLabel}</div>
+                    <div className={'works-grid' + (works.length === 1 ? ' is-single' : '')}>
+                      {works.map((w) => (
+                        <a key={w.url} className="work-card" href={w.url} target="_blank" rel="noopener noreferrer">
+                          <div className="work-browser">
+                            <div className="work-browser-bar">
+                              <span /><span /><span />
+                              <div className="work-browser-url">{displayDomain(w.url)}</div>
+                            </div>
+                            <div className="work-shot">
+                              <img src={w.image} alt={w.name} loading="lazy" width={960} height={600} />
+                            </div>
+                          </div>
+                          <div className="work-info">
+                            <div>
+                              <div className="work-name">{w.name}</div>
+                              <div className="work-sector">{w.sector[lang] ?? w.sector.tr}</div>
+                            </div>
+                            <span className="work-visit">{visitText} ↗</span>
+                          </div>
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                </>
+              )}
 
               {/* TODO: Canlı demo hazır olunca tekrar aç
               <button className="light-term-demo-btn" onClick={p.onOpenDemo}>
