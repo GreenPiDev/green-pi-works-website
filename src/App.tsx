@@ -60,6 +60,18 @@ export default function App() {
     }
   }, [])
 
+  // Esc ile açık proje modalını kapat (yalnızca bir modal açıkken dinlenir)
+  useEffect(() => {
+    if (!termOpen && !demoOpen) return
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      setTermOpen(false)
+      setDemoOpen(false)
+    }
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [termOpen, demoOpen])
+
   const closeTerm = () => setTermOpen(false)
   const openDemo = () => {
     setTermOpen(false)
