@@ -979,11 +979,17 @@
       position: relative;
       background: transparent;
       padding: 10px 0;
+      cursor: grab;
+      touch-action: pan-y; /* dikey sayfa kaydırma serbest, yatay hareket sürüklemeye gider */
+      -webkit-user-select: none;
+      user-select: none;
     }
+    .trusted-marquee-container.is-dragging { cursor: grabbing; }
     .trusted-marquee-track {
       display: flex;
       width: max-content;
       user-select: none;
+      will-change: transform;
     }
     .trusted-marquee-group {
       display: flex;
@@ -992,15 +998,7 @@
       gap: 36px;
       padding-right: 36px;
       flex-shrink: 0;
-      animation: seamlessMarquee 26s linear infinite;
-    }
-    @keyframes seamlessMarquee {
-      0% {
-        transform: translateX(-100%);
-      }
-      100% {
-        transform: translateX(0);
-      }
+      /* Akış ve sürükleme Trusted.tsx içinde JS ile yönetiliyor */
     }
     .trusted-brand-pill {
       display: inline-flex;
